@@ -1,0 +1,86 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Accedi a ETRA",
+        "description": "Inserisci il nome utente e la password dello Sportello Online ETRA. Integrazione della community, non fornita da ETRA S.p.A.",
+        "data": {
+          "username": "Nome utente",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Aggiorna la password",
+        "description": "La password di {username} è stata rifiutata. Inserisci la password attuale dello Sportello Online.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Nome utente o password non validi",
+      "cannot_connect": "Impossibile contattare ETRA",
+      "no_supplies": "Nessuna fornitura idrica o rifiuti trovata per questo account",
+      "unknown": "Errore imprevisto, riprova"
+    },
+    "abort": {
+      "already_configured": "Questo account è già configurato",
+      "reauth_successful": "Autenticazione aggiornata"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opzioni ETRA",
+        "description": "Scegli ogni quante ore aggiornare le forniture e se includere quelle non attive.",
+        "data": {
+          "scan_interval": "Intervallo di aggiornamento (ore)",
+          "include_inactive": "Includi forniture non attive"
+        },
+        "data_description": {
+          "scan_interval": "Ore intere da 1 a 24. Il valore predefinito è 6.",
+          "include_inactive": "Crea dispositivi anche per le forniture che non risultano attive."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "water_reading": {
+        "name": "Lettura contatore"
+      },
+      "water_consumption": {
+        "name": "Ultimo consumo"
+      },
+      "water_reading_date": {
+        "name": "Data ultima lettura"
+      },
+      "bill_amount": {
+        "name": "Importo ultima bolletta"
+      },
+      "bill_due_date": {
+        "name": "Scadenza ultima bolletta"
+      },
+      "bill_payment_status": {
+        "name": "Stato pagamento ultima bolletta",
+        "state": {
+          "paid": "Pagata",
+          "unpaid": "Non pagata",
+          "surplus": "Eccedenza"
+        }
+      },
+      "secco_emptyings": {
+        "name": "Svuotamenti secco"
+      },
+      "secco_volume": {
+        "name": "Volume secco"
+      },
+      "last_emptying": {
+        "name": "Ultimo svuotamento"
+      },
+      "active_containers": {
+        "name": "Contenitori attivi"
+      }
+    }
+  }
+}

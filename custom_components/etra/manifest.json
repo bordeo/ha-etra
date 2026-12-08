@@ -1,0 +1,12 @@
+{
+  "domain": "etra",
+  "name": "ETRA",
+  "codeowners": ["@bordeo"],
+  "config_flow": true,
+  "documentation": "https://github.com/bordeo/ha-etra",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/bordeo/ha-etra/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

@@ -1,0 +1,9 @@
+Official ETRA brand sources used for custom_components/etra/brand/:
+
+- Header wordmark (logo.png / logo@2x.png):
+  https://www.etraspa.it/sites/etraspa.it/files/etra_logo.png
+  Found as <img class="header__logo-image" alt="Home"> on https://www.etraspa.it
+
+- Square mark (icon.png / icon@2x.png):
+  https://www.etraspa.it/sites/etraspa.it/files/favicon.ico
+  Official ETRA pictogram (orange / teal / green arcs) from the same site's favicon.

@@ -1,0 +1,86 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sign in to ETRA",
+        "description": "Use the username and password of your ETRA Sportello Online account. This community integration is not provided by ETRA S.p.A.",
+        "data": {
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Update password",
+        "description": "The password for {username} was rejected. Enter the current Sportello Online password.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid username or password",
+      "cannot_connect": "Unable to reach ETRA",
+      "no_supplies": "No water or waste supplies were found for this account",
+      "unknown": "Unexpected error, please try again"
+    },
+    "abort": {
+      "already_configured": "This account is already configured",
+      "reauth_successful": "Authentication updated"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "ETRA options",
+        "description": "Choose how often to refresh supplies and whether inactive supplies are included.",
+        "data": {
+          "scan_interval": "Update interval (hours)",
+          "include_inactive": "Include inactive supplies"
+        },
+        "data_description": {
+          "scan_interval": "Whole hours from 1 to 24. The default is 6.",
+          "include_inactive": "Also create devices for supplies that are not active."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "water_reading": {
+        "name": "Meter reading"
+      },
+      "water_consumption": {
+        "name": "Last consumption"
+      },
+      "water_reading_date": {
+        "name": "Last reading date"
+      },
+      "bill_amount": {
+        "name": "Latest bill amount"
+      },
+      "bill_due_date": {
+        "name": "Latest bill due date"
+      },
+      "bill_payment_status": {
+        "name": "Latest bill payment status",
+        "state": {
+          "paid": "Paid",
+          "unpaid": "Unpaid",
+          "surplus": "Surplus"
+        }
+      },
+      "secco_emptyings": {
+        "name": "Secco emptyings"
+      },
+      "secco_volume": {
+        "name": "Secco volume"
+      },
+      "last_emptying": {
+        "name": "Last emptying"
+      },
+      "active_containers": {
+        "name": "Active containers"
+      }
+    }
+  }
+}
